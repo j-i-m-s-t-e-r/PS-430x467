@@ -93,9 +93,9 @@ Function Resize-PngImagesInPlace {
     * Navigate to the directory where you saved your script using `cd C:\Path\To\Your\Script`.
     * Then, execute the function, **replacing the example path with the actual path to your image folder**:
         ```powershell
-        Resize-PngImagesInPlace -FolderPath "C:\Path\To\Your\Images" -TargetWidth 443
+        Resize-PngImagesInPlace -FolderPath "C:\Path\To\Your\Images" -TargetWidth 430
         ```
-    * You can change `443` to any other desired width if needed.
+    * You can change `430` to any other desired width if needed.
 
 ---
 
